@@ -29,9 +29,9 @@ Install anaconda to create environment for each python distribution (2.7,3.4,3.5
 - Create pypi config file
 Create a ~/.pypirc file with the following:
 
-    [pypi]
-    username = <username> 
-    password = <password>
+`    [pypi]`
+    `username = <username> `
+    `password = <password>`
 
 ## Creating and uploading wheels
 
